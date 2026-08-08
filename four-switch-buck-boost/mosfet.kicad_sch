@@ -1096,26 +1096,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Driver side"
-		(exclude_from_sim no)
-		(at 85.344 26.67 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "7ddbaff9-471f-4fd1-aeab-dfff4336edca")
-	)
-	(text "Logic side"
-		(exclude_from_sim no)
-		(at 65.278 27.178 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "eab9043c-1088-492e-8bf6-5c3336baebb8")
-	)
 	(junction
 		(at 95.25 44.45)
 		(diameter 0)

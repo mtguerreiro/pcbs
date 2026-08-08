@@ -379,12 +379,24 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -429,7 +441,7 @@
         "uuid": "d1e6b7bc-3e80-457a-a561-959c07e3a55d"
       }
     ],
-    "used_designators": "#FLG1-5,L1-3,J1-6,#PWR1-88,D1-2,C1-81,R1-48,U1-23,Q1-8",
+    "used_designators": "#FLG1-5,L1-4,J1-6,#PWR1-97,D1-2,C1-90,R1-56,U1-26,Q1-8",
     "variants": []
   },
   "sheets": [
@@ -504,6 +516,30 @@
     [
       "b3c9de05-17f8-4d51-ac2c-53e501fa5a51",
       "supply"
+    ],
+    [
+      "b4477e18-8455-43fc-ad5b-9326e2817392",
+      "adc_v_in"
+    ],
+    [
+      "308adacf-30c2-46a6-b6bf-7a2057652376",
+      "adc_v_dc_out"
+    ],
+    [
+      "9c271d6e-8286-4338-9188-6641f9886598",
+      "adc_v_out"
+    ],
+    [
+      "6f150a23-4978-42a3-aebc-217949bfdb75",
+      "adc_ii"
+    ],
+    [
+      "c5569517-bb55-46b8-a26f-7e258d8407e1",
+      "adc_il"
+    ],
+    [
+      "4c28d09e-fd14-4ce8-b2ab-21737d9f1b98",
+      "adc_io"
     ]
   ],
   "text_variables": {},

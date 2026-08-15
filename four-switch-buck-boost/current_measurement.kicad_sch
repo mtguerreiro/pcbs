@@ -913,7 +913,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "29a7034b-265b-4ee8-b0da-ac55c5405450")
-		(property "Reference" "C61"
+		(property "Reference" "C63"
 			(at 61.722 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -977,15 +977,15 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/d9da0f08-9922-456a-b8bd-fd59ca179020/1243d62b-6ba4-4600-89bc-25df56822015"
-					(reference "C66")
+					(reference "C65")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/d9da0f08-9922-456a-b8bd-fd59ca179020/84f18760-723c-41a0-a0ca-da96a1ce5e3b"
-					(reference "C71")
+					(reference "C67")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/d9da0f08-9922-456a-b8bd-fd59ca179020/a3f11d3a-b602-4438-b458-070145c00764"
-					(reference "C61")
+					(reference "C63")
 					(unit 1)
 				)
 			)
@@ -1003,7 +1003,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2c9c63fd-61bb-4895-b9c8-8accabfe2cec")
-		(property "Reference" "#PWR055"
+		(property "Reference" "#PWR075"
 			(at 60.96 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -1063,15 +1063,15 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/d9da0f08-9922-456a-b8bd-fd59ca179020/1243d62b-6ba4-4600-89bc-25df56822015"
-					(reference "#PWR062")
+					(reference "#PWR079")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/d9da0f08-9922-456a-b8bd-fd59ca179020/84f18760-723c-41a0-a0ca-da96a1ce5e3b"
-					(reference "#PWR069")
+					(reference "#PWR083")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/d9da0f08-9922-456a-b8bd-fd59ca179020/a3f11d3a-b602-4438-b458-070145c00764"
-					(reference "#PWR055")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -1088,7 +1088,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "644da308-a979-4808-bf5e-7e226958dc11")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR074"
 			(at 55.88 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -1148,15 +1148,15 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/d9da0f08-9922-456a-b8bd-fd59ca179020/1243d62b-6ba4-4600-89bc-25df56822015"
-					(reference "#PWR061")
+					(reference "#PWR078")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/d9da0f08-9922-456a-b8bd-fd59ca179020/84f18760-723c-41a0-a0ca-da96a1ce5e3b"
-					(reference "#PWR068")
+					(reference "#PWR082")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/d9da0f08-9922-456a-b8bd-fd59ca179020/a3f11d3a-b602-4438-b458-070145c00764"
-					(reference "#PWR056")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -1173,7 +1173,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "805a0a0b-f933-4e78-9da7-1f3a9a837c9d")
-		(property "Reference" "U14"
+		(property "Reference" "U15"
 			(at 59.944 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1257,11 +1257,11 @@
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/d9da0f08-9922-456a-b8bd-fd59ca179020/84f18760-723c-41a0-a0ca-da96a1ce5e3b"
-					(reference "U18")
+					(reference "U17")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/d9da0f08-9922-456a-b8bd-fd59ca179020/a3f11d3a-b602-4438-b458-070145c00764"
-					(reference "U14")
+					(reference "U15")
 					(unit 1)
 				)
 			)
@@ -1278,7 +1278,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ba2215ae-74eb-4cd3-98b3-6613e1b6fdff")
-		(property "Reference" "#PWR054"
+		(property "Reference" "#PWR076"
 			(at 68.58 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -1338,15 +1338,15 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/d9da0f08-9922-456a-b8bd-fd59ca179020/1243d62b-6ba4-4600-89bc-25df56822015"
-					(reference "#PWR063")
+					(reference "#PWR080")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/d9da0f08-9922-456a-b8bd-fd59ca179020/84f18760-723c-41a0-a0ca-da96a1ce5e3b"
-					(reference "#PWR070")
+					(reference "#PWR084")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/d9da0f08-9922-456a-b8bd-fd59ca179020/a3f11d3a-b602-4438-b458-070145c00764"
-					(reference "#PWR054")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -1363,7 +1363,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ce550509-b296-4672-99a4-12a28f5c369f")
-		(property "Reference" "C62"
+		(property "Reference" "C64"
 			(at 70.612 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1427,15 +1427,15 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/d9da0f08-9922-456a-b8bd-fd59ca179020/1243d62b-6ba4-4600-89bc-25df56822015"
-					(reference "C67")
+					(reference "C66")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/d9da0f08-9922-456a-b8bd-fd59ca179020/84f18760-723c-41a0-a0ca-da96a1ce5e3b"
-					(reference "C72")
+					(reference "C68")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/d9da0f08-9922-456a-b8bd-fd59ca179020/a3f11d3a-b602-4438-b458-070145c00764"
-					(reference "C62")
+					(reference "C64")
 					(unit 1)
 				)
 			)
@@ -1452,7 +1452,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dca47829-a99b-4f43-ac66-c499f8548316")
-		(property "Reference" "#PWR053"
+		(property "Reference" "#PWR073"
 			(at 55.88 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -1512,15 +1512,15 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/d9da0f08-9922-456a-b8bd-fd59ca179020/1243d62b-6ba4-4600-89bc-25df56822015"
-					(reference "#PWR060")
+					(reference "#PWR077")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/d9da0f08-9922-456a-b8bd-fd59ca179020/84f18760-723c-41a0-a0ca-da96a1ce5e3b"
-					(reference "#PWR067")
+					(reference "#PWR081")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/d9da0f08-9922-456a-b8bd-fd59ca179020/a3f11d3a-b602-4438-b458-070145c00764"
-					(reference "#PWR053")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)

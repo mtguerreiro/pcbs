@@ -2108,11 +2108,11 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/347e1956-d021-467a-83bb-55984f14cb3b"
-					(reference "C20")
+					(reference "C10")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/46771f2a-37cb-4751-a010-0f21f3e6775e"
-					(reference "C10")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -2191,11 +2191,11 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/347e1956-d021-467a-83bb-55984f14cb3b"
-					(reference "L3")
+					(reference "L2")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/46771f2a-37cb-4751-a010-0f21f3e6775e"
-					(reference "L2")
+					(reference "L3")
 					(unit 1)
 				)
 			)
@@ -2213,7 +2213,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "21e4fe55-f743-41c7-a50e-0089eb273d87")
-		(property "Reference" "TP15"
+		(property "Reference" "TP4"
 			(at 65.786 42.164 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2236,7 +2236,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D4.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 72.39 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -2275,11 +2275,11 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/347e1956-d021-467a-83bb-55984f14cb3b"
-					(reference "TP16")
+					(reference "TP4")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/46771f2a-37cb-4751-a010-0f21f3e6775e"
-					(reference "TP15")
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -2296,7 +2296,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2833a5c9-73ef-4e8c-ae7b-9a87265ddde9")
-		(property "Reference" "#FLG010"
+		(property "Reference" "#FLG06"
 			(at 35.56 29.845 0)
 			(hide yes)
 			(show_name no)
@@ -2356,11 +2356,11 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/347e1956-d021-467a-83bb-55984f14cb3b"
-					(reference "#FLG011")
+					(reference "#FLG06")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/46771f2a-37cb-4751-a010-0f21f3e6775e"
-					(reference "#FLG010")
+					(reference "#FLG07")
 					(unit 1)
 				)
 			)
@@ -2441,11 +2441,11 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/347e1956-d021-467a-83bb-55984f14cb3b"
-					(reference "C27")
+					(reference "C17")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/46771f2a-37cb-4751-a010-0f21f3e6775e"
-					(reference "C17")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -2526,11 +2526,11 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/347e1956-d021-467a-83bb-55984f14cb3b"
-					(reference "C22")
+					(reference "C12")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/46771f2a-37cb-4751-a010-0f21f3e6775e"
-					(reference "C12")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -2547,7 +2547,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4de5f808-b084-4a3e-9e94-123402e76ec7")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR035"
 			(at 22.86 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -2607,11 +2607,11 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/347e1956-d021-467a-83bb-55984f14cb3b"
-					(reference "#PWR034")
+					(reference "#PWR035")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/46771f2a-37cb-4751-a010-0f21f3e6775e"
-					(reference "#PWR030")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -2696,11 +2696,11 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/347e1956-d021-467a-83bb-55984f14cb3b"
-					(reference "U6")
+					(reference "U5")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/46771f2a-37cb-4751-a010-0f21f3e6775e"
-					(reference "U5")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -2781,11 +2781,11 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/347e1956-d021-467a-83bb-55984f14cb3b"
-					(reference "C25")
+					(reference "C15")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/46771f2a-37cb-4751-a010-0f21f3e6775e"
-					(reference "C15")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -2866,11 +2866,11 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/347e1956-d021-467a-83bb-55984f14cb3b"
-					(reference "C21")
+					(reference "C11")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/46771f2a-37cb-4751-a010-0f21f3e6775e"
-					(reference "C11")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -2951,11 +2951,11 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/347e1956-d021-467a-83bb-55984f14cb3b"
-					(reference "C28")
+					(reference "C18")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/46771f2a-37cb-4751-a010-0f21f3e6775e"
-					(reference "C18")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -3036,11 +3036,11 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/347e1956-d021-467a-83bb-55984f14cb3b"
-					(reference "C23")
+					(reference "C13")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/46771f2a-37cb-4751-a010-0f21f3e6775e"
-					(reference "C13")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -3121,11 +3121,11 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/347e1956-d021-467a-83bb-55984f14cb3b"
-					(reference "C26")
+					(reference "C16")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/46771f2a-37cb-4751-a010-0f21f3e6775e"
-					(reference "C16")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -3142,7 +3142,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d90c746f-5e85-4824-86dc-c9e3ffbbbdb9")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR036"
 			(at 73.66 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -3202,11 +3202,11 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/347e1956-d021-467a-83bb-55984f14cb3b"
-					(reference "#PWR035")
+					(reference "#PWR036")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/46771f2a-37cb-4751-a010-0f21f3e6775e"
-					(reference "#PWR031")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -3223,7 +3223,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "db676a01-25c5-4233-bf66-4601cc030d13")
-		(property "Reference" "TP13"
+		(property "Reference" "TP3"
 			(at 65.786 28.956 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3246,7 +3246,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D4.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 72.39 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -3285,11 +3285,11 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/347e1956-d021-467a-83bb-55984f14cb3b"
-					(reference "TP14")
+					(reference "TP3")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/46771f2a-37cb-4751-a010-0f21f3e6775e"
-					(reference "TP13")
+					(reference "TP5")
 					(unit 1)
 				)
 			)
@@ -3370,11 +3370,11 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/347e1956-d021-467a-83bb-55984f14cb3b"
-					(reference "C24")
+					(reference "C14")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/46771f2a-37cb-4751-a010-0f21f3e6775e"
-					(reference "C14")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -3391,7 +3391,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e3fe59ef-b379-4b66-9b82-c305d25f82c8")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR037"
 			(at 80.01 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -3451,11 +3451,11 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/347e1956-d021-467a-83bb-55984f14cb3b"
-					(reference "#PWR036")
+					(reference "#PWR037")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/46771f2a-37cb-4751-a010-0f21f3e6775e"
-					(reference "#PWR032")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -3537,11 +3537,11 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/347e1956-d021-467a-83bb-55984f14cb3b"
-					(reference "C19")
+					(reference "C9")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/46771f2a-37cb-4751-a010-0f21f3e6775e"
-					(reference "C9")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -3558,7 +3558,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e7f10b3a-6130-4f4f-839f-d30da5aea098")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR034"
 			(at 22.86 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -3618,11 +3618,11 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/347e1956-d021-467a-83bb-55984f14cb3b"
-					(reference "#PWR033")
+					(reference "#PWR034")
 					(unit 1)
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/46771f2a-37cb-4751-a010-0f21f3e6775e"
-					(reference "#PWR029")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -3730,10 +3730,10 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/347e1956-d021-467a-83bb-55984f14cb3b"
-					(page "9")
+					(page "7")
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/46771f2a-37cb-4751-a010-0f21f3e6775e"
-					(page "7")
+					(page "9")
 				)
 			)
 		)
@@ -3840,10 +3840,10 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/347e1956-d021-467a-83bb-55984f14cb3b"
-					(page "8")
+					(page "6")
 				)
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/46771f2a-37cb-4751-a010-0f21f3e6775e"
-					(page "6")
+					(page "8")
 				)
 			)
 		)

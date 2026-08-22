@@ -2050,13 +2050,13 @@
 		(uuid "19208b94-d3ac-443b-a55d-95be6f3668e6")
 	)
 	(junction
-		(at 48.26 85.09)
+		(at 48.26 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1ad63a8b-1545-43be-b164-9f0e3cbc4bb0")
 	)
 	(junction
-		(at 119.38 85.09)
+		(at 119.38 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "30161fc2-aee3-4204-a507-4c345d60d5b2")
@@ -2068,19 +2068,19 @@
 		(uuid "3563c6b2-bf27-45cd-b41b-b666bac0e1e1")
 	)
 	(junction
-		(at 109.22 69.85)
+		(at 109.22 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "357dd056-193d-42b9-8add-f61aed3b1cd9")
 	)
 	(junction
-		(at 99.06 85.09)
+		(at 99.06 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "367cbd52-bb10-48fb-9a6b-88f0791a3e81")
 	)
 	(junction
-		(at 66.04 69.85)
+		(at 66.04 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3fb0aa6b-f836-4ac0-9e62-47de47afb74f")
@@ -2092,25 +2092,25 @@
 		(uuid "40d33347-1c43-4a33-9329-2acf58aac09a")
 	)
 	(junction
-		(at 91.44 69.85)
+		(at 91.44 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "526902de-f651-4493-82ca-c57b2a750ca2")
 	)
 	(junction
-		(at 99.06 69.85)
+		(at 99.06 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5fbc0a3c-d515-41d5-ab53-1eb106c8c6fd")
 	)
 	(junction
-		(at 99.06 77.47)
+		(at 99.06 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "693e2b9d-fec8-40ba-9174-8d01b9c12eeb")
 	)
 	(junction
-		(at 38.1 69.85)
+		(at 38.1 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "72627fdb-2479-4606-a5f8-b1c43edf5258")
@@ -2134,13 +2134,13 @@
 		(uuid "7770cca2-546c-47d1-8404-69592aaed664")
 	)
 	(junction
-		(at 48.26 69.85)
+		(at 48.26 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7da4dcb9-c5aa-4341-8ae8-dcbc79fa6aae")
 	)
 	(junction
-		(at 109.22 85.09)
+		(at 109.22 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8a21618c-4a81-4dd5-89d1-2b5c33ad5e35")
@@ -2152,13 +2152,13 @@
 		(uuid "992422d7-8c74-4434-99ba-2824a9929d1d")
 	)
 	(junction
-		(at 59.69 69.85)
+		(at 59.69 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "99c28546-8c7a-4269-8b0e-b3697bfe7c18")
 	)
 	(junction
-		(at 74.93 85.09)
+		(at 74.93 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a3b8416e-6535-453b-9ea2-91d26f778ef9")
@@ -2170,7 +2170,7 @@
 		(uuid "aa1efdfa-7d6f-4b29-a2bd-bdbc58d5a32f")
 	)
 	(junction
-		(at 91.44 77.47)
+		(at 91.44 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b7d7f0bb-4d4f-4f4e-9d20-60b6d4202d55")
@@ -2200,7 +2200,7 @@
 		(uuid "cc30f21d-39c4-4ef7-affb-b626e3960f8a")
 	)
 	(junction
-		(at 119.38 69.85)
+		(at 119.38 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cf1bac7c-d103-4c56-a255-57d3ad3ac411")
@@ -2230,14 +2230,14 @@
 		(uuid "edade819-3632-4c81-ac82-d3f80c724c96")
 	)
 	(junction
-		(at 83.82 69.85)
+		(at 83.82 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f181b314-b43c-4b9c-820b-62728347ed6d")
 	)
 	(wire
 		(pts
-			(xy 66.04 60.96) (xy 66.04 69.85)
+			(xy 66.04 59.69) (xy 66.04 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2247,7 +2247,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 69.85) (xy 99.06 69.85)
+			(xy 91.44 68.58) (xy 99.06 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2257,7 +2257,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 69.85) (xy 66.04 69.85)
+			(xy 67.31 68.58) (xy 66.04 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2267,7 +2267,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 85.09) (xy 74.93 85.09)
+			(xy 48.26 83.82) (xy 74.93 83.82)
 		)
 		(stroke
 			(width 0)
@@ -2277,7 +2277,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 78.74) (xy 48.26 85.09)
+			(xy 48.26 77.47) (xy 48.26 83.82)
 		)
 		(stroke
 			(width 0)
@@ -2307,7 +2307,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 85.09) (xy 109.22 85.09)
+			(xy 119.38 83.82) (xy 109.22 83.82)
 		)
 		(stroke
 			(width 0)
@@ -2377,7 +2377,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 85.09) (xy 48.26 85.09)
+			(xy 38.1 83.82) (xy 48.26 83.82)
 		)
 		(stroke
 			(width 0)
@@ -2417,7 +2417,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 74.93) (xy 67.31 74.93)
+			(xy 66.04 73.66) (xy 67.31 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2427,7 +2427,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 76.2) (xy 99.06 77.47)
+			(xy 99.06 74.93) (xy 99.06 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2477,7 +2477,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 85.09) (xy 99.06 85.09)
+			(xy 109.22 83.82) (xy 99.06 83.82)
 		)
 		(stroke
 			(width 0)
@@ -2497,7 +2497,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 77.47) (xy 91.44 76.2)
+			(xy 91.44 76.2) (xy 91.44 74.93)
 		)
 		(stroke
 			(width 0)
@@ -2507,7 +2507,7 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 69.85) (xy 59.69 69.85)
+			(xy 66.04 68.58) (xy 59.69 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2527,7 +2527,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 74.93) (xy 60.96 74.93)
+			(xy 59.69 73.66) (xy 60.96 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2537,7 +2537,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 69.85) (xy 85.09 69.85)
+			(xy 83.82 68.58) (xy 85.09 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2617,7 +2617,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 76.2) (xy 130.81 77.47)
+			(xy 130.81 74.93) (xy 130.81 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2637,7 +2637,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 69.85) (xy 91.44 71.12)
+			(xy 91.44 68.58) (xy 91.44 69.85)
 		)
 		(stroke
 			(width 0)
@@ -2647,7 +2647,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 74.93) (xy 119.38 69.85)
+			(xy 119.38 73.66) (xy 119.38 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2667,7 +2667,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 69.85) (xy 119.38 69.85)
+			(xy 130.81 68.58) (xy 119.38 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2687,7 +2687,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 67.31) (xy 109.22 69.85)
+			(xy 109.22 66.04) (xy 109.22 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2747,7 +2747,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 68.58) (xy 38.1 69.85)
+			(xy 38.1 67.31) (xy 38.1 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2757,7 +2757,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 69.85) (xy 48.26 73.66)
+			(xy 48.26 68.58) (xy 48.26 72.39)
 		)
 		(stroke
 			(width 0)
@@ -2767,7 +2767,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 85.09) (xy 38.1 78.74)
+			(xy 38.1 83.82) (xy 38.1 77.47)
 		)
 		(stroke
 			(width 0)
@@ -2777,7 +2777,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 71.12) (xy 130.81 69.85)
+			(xy 130.81 69.85) (xy 130.81 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2807,7 +2807,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 85.09) (xy 74.93 85.09)
+			(xy 99.06 83.82) (xy 74.93 83.82)
 		)
 		(stroke
 			(width 0)
@@ -2827,7 +2827,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 69.85) (xy 48.26 69.85)
+			(xy 59.69 68.58) (xy 48.26 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2837,7 +2837,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 85.09) (xy 74.93 86.36)
+			(xy 74.93 83.82) (xy 74.93 85.09)
 		)
 		(stroke
 			(width 0)
@@ -2857,7 +2857,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 80.01) (xy 74.93 85.09)
+			(xy 74.93 78.74) (xy 74.93 83.82)
 		)
 		(stroke
 			(width 0)
@@ -2877,7 +2877,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 60.96) (xy 83.82 69.85)
+			(xy 83.82 59.69) (xy 83.82 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2887,7 +2887,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 60.96) (xy 66.04 60.96)
+			(xy 72.39 59.69) (xy 66.04 59.69)
 		)
 		(stroke
 			(width 0)
@@ -2897,7 +2897,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 69.85) (xy 99.06 71.12)
+			(xy 99.06 68.58) (xy 99.06 69.85)
 		)
 		(stroke
 			(width 0)
@@ -2907,7 +2907,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 85.09) (xy 109.22 87.63)
+			(xy 109.22 83.82) (xy 109.22 86.36)
 		)
 		(stroke
 			(width 0)
@@ -2917,7 +2917,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 74.93) (xy 82.55 77.47)
+			(xy 82.55 73.66) (xy 82.55 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2977,7 +2977,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 69.85) (xy 99.06 69.85)
+			(xy 109.22 68.58) (xy 99.06 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2987,7 +2987,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 80.01) (xy 119.38 85.09)
+			(xy 119.38 78.74) (xy 119.38 83.82)
 		)
 		(stroke
 			(width 0)
@@ -3007,7 +3007,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 85.09) (xy 119.38 85.09)
+			(xy 130.81 83.82) (xy 119.38 83.82)
 		)
 		(stroke
 			(width 0)
@@ -3037,7 +3037,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 77.47) (xy 99.06 78.74)
+			(xy 99.06 76.2) (xy 99.06 77.47)
 		)
 		(stroke
 			(width 0)
@@ -3057,7 +3057,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 69.85) (xy 91.44 69.85)
+			(xy 90.17 68.58) (xy 91.44 68.58)
 		)
 		(stroke
 			(width 0)
@@ -3067,7 +3067,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 80.01) (xy 109.22 85.09)
+			(xy 109.22 78.74) (xy 109.22 83.82)
 		)
 		(stroke
 			(width 0)
@@ -3087,7 +3087,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 104.14) (xy 44.45 105.41)
+			(xy 44.45 102.87) (xy 44.45 104.14)
 		)
 		(stroke
 			(width 0)
@@ -3117,7 +3117,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 104.14) (xy 33.02 105.41)
+			(xy 33.02 102.87) (xy 33.02 104.14)
 		)
 		(stroke
 			(width 0)
@@ -3127,7 +3127,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 74.93) (xy 109.22 69.85)
+			(xy 109.22 73.66) (xy 109.22 68.58)
 		)
 		(stroke
 			(width 0)
@@ -3137,7 +3137,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 77.47) (xy 91.44 77.47)
+			(xy 82.55 76.2) (xy 91.44 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3147,7 +3147,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 69.85) (xy 38.1 69.85)
+			(xy 48.26 68.58) (xy 38.1 68.58)
 		)
 		(stroke
 			(width 0)
@@ -3157,7 +3157,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 77.47) (xy 99.06 77.47)
+			(xy 91.44 76.2) (xy 99.06 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3167,7 +3167,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 83.82) (xy 99.06 85.09)
+			(xy 99.06 82.55) (xy 99.06 83.82)
 		)
 		(stroke
 			(width 0)
@@ -3177,7 +3177,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 69.85) (xy 82.55 69.85)
+			(xy 83.82 68.58) (xy 82.55 68.58)
 		)
 		(stroke
 			(width 0)
@@ -3187,7 +3187,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 60.96) (xy 83.82 60.96)
+			(xy 77.47 59.69) (xy 83.82 59.69)
 		)
 		(stroke
 			(width 0)
@@ -3197,7 +3197,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 69.85) (xy 59.69 74.93)
+			(xy 59.69 68.58) (xy 59.69 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3247,7 +3247,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 69.85) (xy 38.1 73.66)
+			(xy 38.1 68.58) (xy 38.1 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3277,7 +3277,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 69.85) (xy 109.22 69.85)
+			(xy 119.38 68.58) (xy 109.22 68.58)
 		)
 		(stroke
 			(width 0)
@@ -3287,7 +3287,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 82.55) (xy 130.81 85.09)
+			(xy 130.81 81.28) (xy 130.81 83.82)
 		)
 		(stroke
 			(width 0)
@@ -3307,7 +3307,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 68.58) (xy 119.38 69.85)
+			(xy 119.38 67.31) (xy 119.38 68.58)
 		)
 		(stroke
 			(width 0)
@@ -3317,7 +3317,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 99.06 81.28 0)
+		(at 99.06 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3326,8 +3326,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0825f940-713e-45e7-8aa1-e95ec3d7fb6d")
-		(property "Reference" "R50"
-			(at 100.33 80.01 0)
+		(property "Reference" "R55"
+			(at 100.33 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3338,7 +3338,7 @@
 			)
 		)
 		(property "Value" "13.3k"
-			(at 100.33 82.55 0)
+			(at 100.33 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3349,7 +3349,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 99.06 81.28 0)
+			(at 99.06 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3360,7 +3360,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 81.28 0)
+			(at 99.06 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3371,7 +3371,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 99.06 81.28 0)
+			(at 99.06 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3390,7 +3390,7 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/b3c9de05-17f8-4d51-ac2c-53e501fa5a51"
-					(reference "R50")
+					(reference "R55")
 					(unit 1)
 				)
 			)
@@ -3479,7 +3479,7 @@
 	)
 	(symbol
 		(lib_id "Regulator_Switching:LMR62014XMF")
-		(at 74.93 72.39 0)
+		(at 74.93 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3489,7 +3489,7 @@
 		(dnp no)
 		(uuid "18e45c69-28e4-4987-aa00-05065a9356d9")
 		(property "Reference" "U24"
-			(at 74.93 64.008 0)
+			(at 74.93 62.738 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3499,7 +3499,7 @@
 			)
 		)
 		(property "Value" "LMR62014XMF"
-			(at 74.93 66.04 0)
+			(at 74.93 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3509,7 +3509,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5_HandSoldering"
-			(at 76.2 78.74 0)
+			(at 76.2 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3522,7 +3522,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lmr62014.pdf"
-			(at 74.93 69.85 0)
+			(at 74.93 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3533,7 +3533,7 @@
 			)
 		)
 		(property "Description" "1.4A, 20Vout Step-Up Voltage Regulator, 1.6MHz Frequency, SOT-23-5"
-			(at 74.93 72.39 0)
+			(at 74.93 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3569,7 +3569,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 38.1 68.58 0)
+		(at 38.1 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3578,8 +3578,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1ba025e1-9ee2-4cc7-84d7-b34d6b752108")
-		(property "Reference" "#PWR0106"
-			(at 38.1 72.39 0)
+		(property "Reference" "#PWR0111"
+			(at 38.1 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3590,7 +3590,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 38.1 64.77 0)
+			(at 38.1 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3600,7 +3600,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 38.1 68.58 0)
+			(at 38.1 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3611,7 +3611,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 68.58 0)
+			(at 38.1 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3622,7 +3622,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 38.1 68.58 0)
+			(at 38.1 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3638,7 +3638,7 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/b3c9de05-17f8-4d51-ac2c-53e501fa5a51"
-					(reference "#PWR0106")
+					(reference "#PWR0111")
 					(unit 1)
 				)
 			)
@@ -3646,7 +3646,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 109.22 87.63 180)
+		(at 109.22 86.36 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3655,8 +3655,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1ed24f2a-bee5-47a2-a502-431d0c5d33d7")
-		(property "Reference" "TP20"
-			(at 110.744 89.154 0)
+		(property "Reference" "TP26"
+			(at 110.744 87.884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3667,7 +3667,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 107.95 86.3601 0)
+			(at 107.95 85.0901 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3678,8 +3678,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D4.0mm"
-			(at 104.14 87.63 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 104.14 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3690,7 +3690,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 87.63 0)
+			(at 104.14 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3701,7 +3701,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 109.22 87.63 0)
+			(at 109.22 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3717,7 +3717,7 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/b3c9de05-17f8-4d51-ac2c-53e501fa5a51"
-					(reference "TP20")
+					(reference "TP26")
 					(unit 1)
 				)
 			)
@@ -3734,7 +3734,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2f5119d0-ef05-472b-afd7-96c68a009d58")
-		(property "Reference" "R46"
+		(property "Reference" "R50"
 			(at 110.49 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3798,7 +3798,7 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/b3c9de05-17f8-4d51-ac2c-53e501fa5a51"
-					(reference "R46")
+					(reference "R50")
 					(unit 1)
 				)
 			)
@@ -3906,7 +3906,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3fbbbe87-8dac-45b9-91a7-38fea9da29f6")
-		(property "Reference" "TP19"
+		(property "Reference" "TP24"
 			(at 131.064 48.514 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3929,7 +3929,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D4.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 124.46 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -3968,7 +3968,7 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/b3c9de05-17f8-4d51-ac2c-53e501fa5a51"
-					(reference "TP19")
+					(reference "TP24")
 					(unit 1)
 				)
 			)
@@ -3976,7 +3976,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 91.44 73.66 0)
+		(at 91.44 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3986,7 +3986,7 @@
 		(dnp no)
 		(uuid "40d1bc9e-4499-48dd-95b9-e1cdc17ba3dd")
 		(property "Reference" "C94"
-			(at 93.472 72.39 0)
+			(at 93.472 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3997,7 +3997,7 @@
 			)
 		)
 		(property "Value" "DNP"
-			(at 93.472 74.93 0)
+			(at 93.472 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4008,7 +4008,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 91.44 73.66 0)
+			(at 91.44 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4019,7 +4019,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 73.66 0)
+			(at 91.44 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4030,7 +4030,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 91.44 73.66 0)
+			(at 91.44 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4057,7 +4057,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 38.1 76.2 0)
+		(at 38.1 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4067,7 +4067,7 @@
 		(dnp no)
 		(uuid "467d7339-903f-40ef-8669-e538f674b597")
 		(property "Reference" "C92"
-			(at 40.132 74.93 0)
+			(at 40.132 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4078,7 +4078,7 @@
 			)
 		)
 		(property "Value" "4.7uF"
-			(at 40.132 77.47 0)
+			(at 40.132 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4089,7 +4089,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 38.1 76.2 0)
+			(at 38.1 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4100,7 +4100,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 38.1 76.2 0)
+			(at 38.1 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4111,7 +4111,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 38.1 76.2 0)
+			(at 38.1 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4138,7 +4138,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 48.26 76.2 0)
+		(at 48.26 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4148,7 +4148,7 @@
 		(dnp no)
 		(uuid "570a8ea8-c50b-4484-9f23-1fbdf01539d4")
 		(property "Reference" "C93"
-			(at 50.292 74.93 0)
+			(at 50.292 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4159,7 +4159,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 50.292 77.47 0)
+			(at 50.292 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4170,7 +4170,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 48.26 76.2 0)
+			(at 48.26 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4181,7 +4181,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 76.2 0)
+			(at 48.26 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4192,7 +4192,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 48.26 76.2 0)
+			(at 48.26 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4228,7 +4228,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e43b613-f156-48b2-95e2-6327db8d5b43")
-		(property "Reference" "R45"
+		(property "Reference" "R49"
 			(at 60.706 32.258 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4290,7 +4290,7 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/b3c9de05-17f8-4d51-ac2c-53e501fa5a51"
-					(reference "R45")
+					(reference "R49")
 					(unit 1)
 				)
 			)
@@ -4298,7 +4298,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 44.45 105.41 180)
+		(at 44.45 104.14 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4307,8 +4307,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "63446d19-2f6d-4abb-9e72-ced340473eea")
-		(property "Reference" "#PWR0103"
-			(at 44.45 101.6 0)
+		(property "Reference" "#PWR0112"
+			(at 44.45 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4319,7 +4319,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 44.45 109.22 0)
+			(at 44.45 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4329,7 +4329,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 44.45 105.41 0)
+			(at 44.45 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4340,7 +4340,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 105.41 0)
+			(at 44.45 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4351,7 +4351,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 44.45 105.41 0)
+			(at 44.45 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4367,7 +4367,7 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/b3c9de05-17f8-4d51-ac2c-53e501fa5a51"
-					(reference "#PWR0103")
+					(reference "#PWR0112")
 					(unit 1)
 				)
 			)
@@ -4384,7 +4384,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6789666b-bbc5-43d8-83ca-9f32383abd4c")
-		(property "Reference" "R47"
+		(property "Reference" "R51"
 			(at 110.49 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4448,7 +4448,7 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/b3c9de05-17f8-4d51-ac2c-53e501fa5a51"
-					(reference "R47")
+					(reference "R51")
 					(unit 1)
 				)
 			)
@@ -4456,7 +4456,7 @@
 	)
 	(symbol
 		(lib_id "Device:L_Small")
-		(at 74.93 60.96 90)
+		(at 74.93 59.69 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4466,7 +4466,7 @@
 		(dnp no)
 		(uuid "6c6512a4-f1c3-4dd4-8722-b3cd80eb0614")
 		(property "Reference" "L5"
-			(at 74.93 57.15 90)
+			(at 74.93 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4476,7 +4476,7 @@
 			)
 		)
 		(property "Value" "10uH"
-			(at 74.93 59.182 90)
+			(at 74.93 57.912 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4486,7 +4486,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_Vishay_IHLP-2525"
-			(at 74.93 60.96 0)
+			(at 74.93 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4497,7 +4497,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 60.96 0)
+			(at 74.93 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4508,7 +4508,7 @@
 			)
 		)
 		(property "Description" "Inductor, small symbol"
-			(at 74.93 60.96 0)
+			(at 74.93 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4535,7 +4535,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 119.38 68.58 0)
+		(at 119.38 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4544,8 +4544,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6cbc1b87-97c9-49d4-8ec1-88615b6870dc")
-		(property "Reference" "#PWR0108"
-			(at 119.38 72.39 0)
+		(property "Reference" "#PWR0114"
+			(at 119.38 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4556,7 +4556,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 119.38 64.77 0)
+			(at 119.38 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4566,7 +4566,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 119.38 68.58 0)
+			(at 119.38 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4577,7 +4577,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 68.58 0)
+			(at 119.38 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4588,7 +4588,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 119.38 68.58 0)
+			(at 119.38 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4604,7 +4604,7 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/b3c9de05-17f8-4d51-ac2c-53e501fa5a51"
-					(reference "#PWR0108")
+					(reference "#PWR0114")
 					(unit 1)
 				)
 			)
@@ -4700,7 +4700,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "83c97149-3a30-486d-b870-7e7d76082bc9")
-		(property "Reference" "R54"
+		(property "Reference" "R52"
 			(at 149.86 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4764,7 +4764,7 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/b3c9de05-17f8-4d51-ac2c-53e501fa5a51"
-					(reference "R54")
+					(reference "R52")
 					(unit 1)
 				)
 			)
@@ -4781,7 +4781,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "98c5cb8f-ecdf-4ed1-bb10-265335b4a1a1")
-		(property "Reference" "#PWR0104"
+		(property "Reference" "#PWR0108"
 			(at 74.93 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -4841,7 +4841,7 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/b3c9de05-17f8-4d51-ac2c-53e501fa5a51"
-					(reference "#PWR0104")
+					(reference "#PWR0108")
 					(unit 1)
 				)
 			)
@@ -4849,7 +4849,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky_Small_Filled")
-		(at 87.63 69.85 0)
+		(at 87.63 68.58 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4859,8 +4859,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9ab920dd-5a70-4c6a-abf3-9a5cbb3c6adf")
-		(property "Reference" "D3"
-			(at 87.884 67.564 0)
+		(property "Reference" "D8"
+			(at 87.884 66.294 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4870,7 +4870,7 @@
 			)
 		)
 		(property "Value" "D_Schottky_Small_Filled"
-			(at 87.884 66.04 0)
+			(at 87.884 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4881,7 +4881,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
-			(at 87.63 69.85 90)
+			(at 87.63 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4892,7 +4892,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 87.63 69.85 90)
+			(at 87.63 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4903,7 +4903,7 @@
 			)
 		)
 		(property "Description" "Schottky diode, small symbol, filled shape"
-			(at 87.63 69.85 0)
+			(at 87.63 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4922,7 +4922,7 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/b3c9de05-17f8-4d51-ac2c-53e501fa5a51"
-					(reference "D3")
+					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -4930,7 +4930,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 74.93 86.36 0)
+		(at 74.93 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4939,8 +4939,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a344da04-cac4-4d50-83e4-500a3f89a94e")
-		(property "Reference" "#PWR0107"
-			(at 74.93 92.71 0)
+		(property "Reference" "#PWR0113"
+			(at 74.93 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4951,7 +4951,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 74.93 90.17 0)
+			(at 74.93 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4961,7 +4961,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 74.93 86.36 0)
+			(at 74.93 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4972,7 +4972,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 74.93 86.36 0)
+			(at 74.93 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4983,7 +4983,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 74.93 86.36 0)
+			(at 74.93 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4999,7 +4999,7 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/b3c9de05-17f8-4d51-ac2c-53e501fa5a51"
-					(reference "#PWR0107")
+					(reference "#PWR0113")
 					(unit 1)
 				)
 			)
@@ -5007,7 +5007,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 130.81 80.01 0)
+		(at 130.81 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5016,8 +5016,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a656bdd9-b375-4c68-8d5a-07f5a2ed2332")
-		(property "Reference" "R55"
-			(at 132.08 78.74 0)
+		(property "Reference" "R56"
+			(at 132.08 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5028,7 +5028,7 @@
 			)
 		)
 		(property "Value" "20k"
-			(at 132.08 81.28 0)
+			(at 132.08 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5039,7 +5039,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 130.81 80.01 0)
+			(at 130.81 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5050,7 +5050,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 130.81 80.01 0)
+			(at 130.81 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5061,7 +5061,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 130.81 80.01 0)
+			(at 130.81 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5080,7 +5080,7 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/b3c9de05-17f8-4d51-ac2c-53e501fa5a51"
-					(reference "R55")
+					(reference "R56")
 					(unit 1)
 				)
 			)
@@ -5262,7 +5262,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 33.02 105.41 180)
+		(at 33.02 104.14 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5271,8 +5271,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b1cf15e5-b65f-4343-9acf-d29c40e1a9d8")
-		(property "Reference" "#PWR0102"
-			(at 33.02 101.6 0)
+		(property "Reference" "#PWR0110"
+			(at 33.02 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5283,7 +5283,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 33.02 109.22 0)
+			(at 33.02 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5293,7 +5293,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 33.02 105.41 0)
+			(at 33.02 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5304,7 +5304,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 105.41 0)
+			(at 33.02 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5315,7 +5315,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 33.02 105.41 0)
+			(at 33.02 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5331,7 +5331,7 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/b3c9de05-17f8-4d51-ac2c-53e501fa5a51"
-					(reference "#PWR0102")
+					(reference "#PWR0110")
 					(unit 1)
 				)
 			)
@@ -5418,7 +5418,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint_Small")
-		(at 109.22 67.31 0)
+		(at 109.22 66.04 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5428,8 +5428,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c08f782c-beeb-4ad5-876c-e113faf837b5")
-		(property "Reference" "TP17"
-			(at 110.744 65.786 0)
+		(property "Reference" "TP25"
+			(at 110.744 64.516 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5440,7 +5440,7 @@
 			)
 		)
 		(property "Value" "TestPoint_Small"
-			(at 107.95 68.5799 0)
+			(at 107.95 67.3099 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5451,8 +5451,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D4.0mm"
-			(at 104.14 67.31 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 104.14 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5463,7 +5463,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 67.31 0)
+			(at 104.14 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5474,7 +5474,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 109.22 67.31 0)
+			(at 109.22 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5490,7 +5490,7 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/b3c9de05-17f8-4d51-ac2c-53e501fa5a51"
-					(reference "TP17")
+					(reference "TP25")
 					(unit 1)
 				)
 			)
@@ -5498,7 +5498,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 33.02 104.14 0)
+		(at 33.02 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5508,7 +5508,7 @@
 		(dnp no)
 		(uuid "c57842e2-57b7-436b-8a22-11597765ed1a")
 		(property "Reference" "#FLG08"
-			(at 33.02 102.235 0)
+			(at 33.02 100.965 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5519,7 +5519,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 33.02 100.076 0)
+			(at 33.02 98.806 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5529,7 +5529,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 33.02 104.14 0)
+			(at 33.02 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5540,7 +5540,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 104.14 0)
+			(at 33.02 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5551,7 +5551,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 33.02 104.14 0)
+			(at 33.02 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5656,7 +5656,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED_Small_Filled")
-		(at 130.81 73.66 90)
+		(at 130.81 72.39 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5665,8 +5665,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c7e28bf1-041c-4c86-b757-71382bbb5298")
-		(property "Reference" "D8"
-			(at 132.334 72.39 90)
+		(property "Reference" "D9"
+			(at 132.334 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5677,7 +5677,7 @@
 			)
 		)
 		(property "Value" "LED_Small_Filled"
-			(at 133.35 74.8664 90)
+			(at 133.35 73.5964 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5689,7 +5689,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
-			(at 130.81 73.66 90)
+			(at 130.81 72.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5700,7 +5700,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 130.81 73.66 90)
+			(at 130.81 72.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5711,7 +5711,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode, small symbol, filled shape"
-			(at 130.81 73.66 0)
+			(at 130.81 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5722,7 +5722,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 130.81 73.66 0)
+			(at 130.81 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5741,7 +5741,7 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/b3c9de05-17f8-4d51-ac2c-53e501fa5a51"
-					(reference "D8")
+					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -5749,7 +5749,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 63.5 74.93 90)
+		(at 63.5 73.66 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5758,8 +5758,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c80d5df6-0edc-4fb1-a74b-59c0bc500d34")
-		(property "Reference" "R48"
-			(at 63.246 72.898 90)
+		(property "Reference" "R53"
+			(at 63.246 71.628 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5769,7 +5769,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 63.5 77.216 90)
+			(at 63.5 75.946 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5779,7 +5779,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 63.5 74.93 0)
+			(at 63.5 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5790,7 +5790,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 74.93 0)
+			(at 63.5 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5801,7 +5801,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 63.5 74.93 0)
+			(at 63.5 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5820,7 +5820,7 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/b3c9de05-17f8-4d51-ac2c-53e501fa5a51"
-					(reference "R48")
+					(reference "R53")
 					(unit 1)
 				)
 			)
@@ -6000,7 +6000,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d4f60d10-5cca-4239-8c82-ea83476d1bb4")
-		(property "Reference" "TP18"
+		(property "Reference" "TP23"
 			(at 131.064 25.146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6023,7 +6023,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D4.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 124.46 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -6062,7 +6062,7 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/b3c9de05-17f8-4d51-ac2c-53e501fa5a51"
-					(reference "TP18")
+					(reference "TP23")
 					(unit 1)
 				)
 			)
@@ -6070,7 +6070,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 44.45 104.14 0)
+		(at 44.45 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6080,7 +6080,7 @@
 		(dnp no)
 		(uuid "d6e97289-3c9c-4872-95e7-26ca8751bb57")
 		(property "Reference" "#FLG09"
-			(at 44.45 102.235 0)
+			(at 44.45 100.965 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6091,7 +6091,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 44.45 100.076 0)
+			(at 44.45 98.806 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6101,7 +6101,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 44.45 104.14 0)
+			(at 44.45 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6112,7 +6112,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 104.14 0)
+			(at 44.45 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6123,7 +6123,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 44.45 104.14 0)
+			(at 44.45 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6228,7 +6228,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 109.22 77.47 0)
+		(at 109.22 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6238,7 +6238,7 @@
 		(dnp no)
 		(uuid "eae8268e-f7bd-40fb-ace9-3026c651b0e3")
 		(property "Reference" "C95"
-			(at 111.252 76.2 0)
+			(at 111.252 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6249,7 +6249,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 111.252 78.74 0)
+			(at 111.252 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6260,7 +6260,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 109.22 77.47 0)
+			(at 109.22 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6271,7 +6271,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 77.47 0)
+			(at 109.22 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6282,7 +6282,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 109.22 77.47 0)
+			(at 109.22 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6318,7 +6318,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ee36005c-ae6e-4ae4-9503-b7bec6a67356")
-		(property "Reference" "#PWR0100"
+		(property "Reference" "#PWR0107"
 			(at 27.94 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -6378,7 +6378,7 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/b3c9de05-17f8-4d51-ac2c-53e501fa5a51"
-					(reference "#PWR0100")
+					(reference "#PWR0107")
 					(unit 1)
 				)
 			)
@@ -6386,7 +6386,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 119.38 77.47 0)
+		(at 119.38 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6396,7 +6396,7 @@
 		(dnp no)
 		(uuid "f0fa2a02-cdfc-441e-8abd-8163a6c5687c")
 		(property "Reference" "C96"
-			(at 121.412 76.2 0)
+			(at 121.412 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6407,7 +6407,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 121.412 78.74 0)
+			(at 121.412 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6418,7 +6418,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 119.38 77.47 0)
+			(at 119.38 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6429,7 +6429,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 77.47 0)
+			(at 119.38 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6440,7 +6440,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 119.38 77.47 0)
+			(at 119.38 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6467,7 +6467,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 99.06 73.66 0)
+		(at 99.06 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6476,8 +6476,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f25fbbef-6db5-4c93-8863-73458104ac9b")
-		(property "Reference" "R49"
-			(at 100.33 72.39 0)
+		(property "Reference" "R54"
+			(at 100.33 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6488,7 +6488,7 @@
 			)
 		)
 		(property "Value" "117k"
-			(at 100.33 74.93 0)
+			(at 100.33 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6499,7 +6499,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 99.06 73.66 0)
+			(at 99.06 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6510,7 +6510,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 73.66 0)
+			(at 99.06 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6521,7 +6521,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 99.06 73.66 0)
+			(at 99.06 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6540,7 +6540,7 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/b3c9de05-17f8-4d51-ac2c-53e501fa5a51"
-					(reference "R49")
+					(reference "R54")
 					(unit 1)
 				)
 			)
@@ -6638,7 +6638,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fc1ebefb-cff7-4d2d-8f0f-df1b5036dba0")
-		(property "Reference" "#PWR0105"
+		(property "Reference" "#PWR0109"
 			(at 138.43 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -6698,7 +6698,7 @@
 		(instances
 			(project "four-switch-buck-boost"
 				(path "/d1e6b7bc-3e80-457a-a561-959c07e3a55d/b3c9de05-17f8-4d51-ac2c-53e501fa5a51"
-					(reference "#PWR0105")
+					(reference "#PWR0109")
 					(unit 1)
 				)
 			)
